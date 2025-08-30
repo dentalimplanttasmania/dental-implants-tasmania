@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Dental Implants Tasmania | All-on-4® & IV Sedation in Launceston</title>
+  <meta name="description" content="Purpose-built implant clinic in Launceston providing CBCT-guided dental implants, All-on-4® full-arch solutions and gentle IV sedation. Call (03) 6388 1558." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --ink:#0f2230; --muted:#5b6d78; --line:#e6edf2; --paper:#ffffff; --bg:#f4f8fb;
+      --teal:#0f766e; --teal-dark:#0e5f59; --navy:#0f2c38;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0}
+    body{font:16px/1.6 "Inter",system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff}
+
+    /* Sticky contact bar */
+    .stickybar{position:sticky; top:0; z-index:20; display:flex; gap:10px; justify-content:center; padding:10px; background:#fff; border-bottom:1px solid var(--line)}
+    .pill{display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border-radius:999px; text-decoration:none; border:1px solid var(--line); color:var(--ink); font-weight:600}
+    .pill--call{background:var(--teal); color:#fff; border-color:transparent}
+    .pill--light{background:#fff}
+
+    /* Header */
+    .sitehead{display:flex; align-items:center; justify-content:space-between; padding:18px 16px}
+    .brand{display:flex; gap:12px; align-items:center}
+    .badge{background:var(--navy); color:#fff; font-weight:800; letter-spacing:.08em; padding:8px 10px; border-radius:10px}
+    .brand small{display:block; color:var(--muted); margin-top:2px; font-weight:600}
+    .mainnav a{color:var(--navy); text-decoration:none; font-weight:700; margin-left:16px}
+    .mainnav a:hover{text-decoration:underline}
+
+    /* Hero */
+    .hero{display:grid; gap:24px; align-items:stretch; grid-template-columns: 1.2fr .8fr; padding:36px 16px;
+      background: radial-gradient(1000px 400px at 0% -10%, #0f2c38 0%, #081a22 60%, #051217 100%); color:#eaf6f6;}
+    .hero__left h1{font-size:34px; line-height:1.1; margin:0 0 8px}
+    .accent{color:#58f0d6}
+    .lead{max-width:48ch; margin-bottom:14px}
+    .cta{display:flex; gap:10px; flex-wrap:wrap; margin:16px 0}
+    .btn{background:var(--teal); color:#fff; text-decoration:none; padding:10px 16px; border-radius:12px; font-weight:700; border:1px solid transparent}
+    .btn--ghost{background:transparent; border-color:#3a6165; color:#cfe8e6}
+    .btn--full{display:block; text-align:center}
+    .ticks{list-style:none; padding:0; margin:18px 0 0}
+    .ticks li{padding-left:24px; position:relative; margin:6px 0}
+    .ticks li:before{content:"✓"; position:absolute; left:0; top:0; color:#58f0d6; font-weight:800}
+
+    .hero__card{background:#0b2229; border:1px solid #19373c; border-radius:16px; padding:18px}
+    .hero__card h3{margin:0 0 10px}
+    .snap{list-style:none; padding:0; margin:0 0 14px}
+    .snap li{margin:6px 0; color:#c1d7d6}
+    .hero__contact .btn{width:100%; margin-bottom:8px}
+
+    /* Sections */
+    .wrap{max-width:1100px; margin:0 auto; padding:36px 16px}
+    .sec-title{margin:0 0 14px; font-size:26px}
+    .grid{display:grid; gap:16px; grid-template-columns:repeat(3,1fr)}
+    .card{background:var(--paper); border:1px solid var(--line); border-radius:14px; padding:18px}
+    .icon{font-size:28px}
+    .arrow{display:inline-block; margin-top:8px; font-weight:700; color:var(--navy); text-decoration:none}
+    .arrow:after{content:" →"}
+
+    .band{background:var(--bg); border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+    .cols{display:grid; gap:24px; grid-template-columns:1.2fr .8fr}
+    .muted{color:var(--muted)}
+    .panel{background:#fff; border:1px solid var(--line); border-radius:14px; padding:18px}
+    .panel__actions{display:flex; gap:10px; margin-top:12px}
+    .btn--sm{padding:8px 12px; border-radius:10px}
+
+    /* Steps */
+    .steps{list-style:none; padding:0; margin:0}
+    .steps li{border-left:3px solid var(--teal); padding:10px 14px; margin:0 0 12px; background:var(--bg); border-radius:10px}
+    .steps h4{margin:0 0 4px}
+
+    /* Map */
+    .mapband{background:#f8fbfd; border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+    .mapframe{border-radius:16px; overflow:hidden; border:1px solid var(--line)}
+    .mapframe iframe{width:100%; height:420px; border:0}
+
+    /* Hours / FAQ */
+    .cols--2{grid-template-columns:1fr 1fr}
+    .hours{list-style:none; padding:0; margin:0; border:1px solid var(--line); border-radius:12px; overflow:hidden}
+    .hours li{display:flex; justify-content:space-between; gap:10px; padding:10px 12px; border-top:1px solid var(--line); background:#fff}
+    .hours li:first-child{border-top:none}
+    .faq{border:1px solid var(--line); border-radius:12px; padding:10px 12px; margin-bottom:10px; background:#fff}
+    .faq summary{cursor:pointer; font-weight:700; color:var(--navy)}
+    .faq p{margin:8px 0 0}
+
+    /* Links & Social */
+    .links{display:grid; grid-template-columns:repeat(3,1fr); gap:10px; list-style:none; padding:0}
+    .links a{display:block; padding:10px 12px; border:1px solid var(--line); border-radius:10px; text-decoration:none; color:var(--navy); background:#fff}
+    .social{display:flex; gap:10px; flex-wrap:wrap; margin-top:14px}
+    .social a{padding:8px 10px; border:1px solid var(--line); border-radius:999px; text-decoration:none; color:var(--ink); background:#fff}
+
+    /* Footer */
+    .foot{background:var(--navy); color:#cfe1e6; margin-top:24px}
+    .foot__grid{display:flex; align-items:center; justify-content:space-between; gap:16px; padding-top:18px; padding-bottom:6px}
+    .foot__name{font-weight:800}
+    .foot__meta{color:#a7bdc5}
+    .foot__actions .pill{border-color:#35525a; color:#dff1f0}
+    .foot__copy{text-align:center; color:#87a6b1; padding:12px 16px 22px; margin:0}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr 1fr}
+      .cols,.cols--2{grid-template-columns:1fr}
+      .links{grid-template-columns:1fr 1fr}
+    }
+    @media (max-width:640px){
+      .grid{grid-template-columns:1fr}
+      .links{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Contact Bar -->
+  <div class="stickybar">
+    <a href="tel:+61363881558" class="pill pill--call">Call (03) 6388 1558</a>
+    <a href="mailto:launceston@innovadental.com.au" class="pill">Email</a>
+    <a href="https://maps.app.goo.gl/rUMHnBNDQoVbmR1v6" target="_blank" rel="noopener" class="pill">Directions</a>
+  </div>
+
+  <!-- Header -->
+  <header class="sitehead">
+    <div class="brand">
+      <span class="badge">TAS</span>
+      <div>
+        <strong>Dental Implants Tasmania</strong>
+        <small>Launceston • CBCT-guided care</small>
+      </div>
+    </div>
+    <nav class="mainnav">
+      <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#process">Process</a>
+      <a href="#map">Find Us</a>
+      <a href="#hours">Hours</a>
+    </nav>
+  </header>
+
+  <!-- Split Hero -->
+  <section class="hero">
+    <div class="hero__left">
+      <h1>Precision Implants & <span class="accent">All-on-4®</span> with IV Sedation</h1>
+      <p class="lead">
+        A purpose-built implant clinic delivering CBCT-guided planning, gentle sedation
+        and long-lasting results for single, multiple and full-arch cases across Northern Tasmania.
+      </p>
+      <div class="cta">
+        <a class="btn" href="tel:+61363881558">Call (03) 6388 1558</a>
+        <a class="btn btn--ghost" href="https://dentalimplantstasmania.com.au/dental-implants/" target="_blank">Explore Implants</a>
+      </div>
+
+      <ul class="ticks">
+        <li>CBCT-guided & digital workflow</li>
+        <li>Comfort care for anxious patients</li>
+        <li>Central Launceston location</li>
+      </ul>
+    </div>
+
+    <aside class="hero__card">
+      <h3>Clinic Snapshot</h3>
+      <ul class="snap">
+        <li>Single tooth to full-arch</li>
+        <li>All-on-4® fixed solutions</li>
+        <li>IV sedation available</li>
+        <li>Evidence-based protocols</li>
+      </ul>
+      <div class="hero__contact">
+        <a class="btn btn--full" href="mailto:launceston@innovadental.com.au">Email Clinic</a>
+        <a class="btn btn--full btn--ghost" href="https://maps.app.goo.gl/rUMHnBNDQoVbmR1v6" target="_blank" rel="noopener">Get Directions</a>
+      </div>
+    </aside>
+  </section>
+
+  <!-- Services Grid -->
+  <section id="services" class="wrap">
+    <h2 class="sec-title">Treatments</h2>
+    <div class="grid">
+      <article class="card">
+        
+        <h3>Dental Implants</h3>
+        <p>High-strength titanium fixtures with aesthetic ceramic crowns for natural-looking, long-term function.</p>
+        <a class="arrow" href="https://dentalimplantstasmania.com.au/dental-implants/" target="_blank" rel="noopener">Learn more</a>
+      </article>
+      <article class="card">
+               <h3>All-on-4® / Full-Arch</h3>
+        <p>Fixed full-arch teeth on as few as four implants—streamlined planning and predictable outcomes.</p>
+        <a class="arrow" href="https://dentalimplantstasmania.com.au/full-arch/" target="_blank" rel="noopener">Learn more</a>
+      </article>
+      <article class="card">
+     
+        <h3>Dental Anxiety & Sedation</h3>
+        <p>Gentle IV sedation options and a calm, supportive environment for nervous patients.</p>
+        <a class="arrow" href="https://dentalimplantstasmania.com.au/dental-anxiety/" target="_blank" rel="noopener">Learn more</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- Why Us band -->
+  <section id="why" class="band">
+    <div class="wrap">
+      <div class="cols">
+        <div>
+          <h2>Why choose us?</h2>
+          <p class="muted">
+            We combine CBCT imaging, digital planning and evidence-based surgical protocols to create
+            predictable, aesthetic outcomes—supported by a friendly team and a relaxed environment.
+          </p>
+          <ul class="ticks ticks--tight">
+            <li>Dedicated implant facility</li>
+            <li>Transparent, tailored plans</li>
+            <li>Local after-care & support</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>About & Contact</h3>
+          <p><strong>Address:</strong> 93 Bathurst St, Launceston TAS 7250</p>
+          <p><strong>Phone:</strong> <a href="tel:+61363881558">(03) 6388 1558</a></p>
+          <p><strong>Email:</strong> <a href="mailto:launceston@innovadental.com.au">launceston@innovadental.com.au</a></p>
+          <div class="panel__actions">
+            <a class="btn btn--sm" href="tel:+61363881558">Call Now</a>
+            <a class="btn btn--sm btn--ghost" href="mailto:launceston@innovadental.com.au">Email</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process / timeline -->
+  <section id="process" class="wrap">
+    <h2 class="sec-title">Your Implant Journey</h2>
+    <ol class="steps">
+      <li>
+        <h4>1) Consultation & CBCT</h4>
+        <p>We assess bone, bite and soft tissues with CBCT imaging and digital planning.</p>
+      </li>
+      <li>
+        <h4>2) Treatment Plan</h4>
+        <p>Clear options, timeframes and fees tailored to your goals.</p>
+      </li>
+      <li>
+        <h4>3) Guided Surgery</h4>
+        <p>Evidence-based protocols with gentle IV sedation available.</p>
+      </li>
+      <li>
+        <h4>4) Restorations & Reviews</h4>
+        <p>Aesthetic provisional and final teeth, with local follow-up care.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- Map -->
+  <section id="map" class="mapband">
+    <div class="wrap">
+      <h2 class="sec-title">Find Us</h2>
+      <div class="mapframe">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2990.804135672795!2d147.137374!3d-41.4434714!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xaa70a70235ef1553%3A0x1dfa77beaf0cc6a9!2sDental%20Implants%20Tasmania!5e0!3m2!1sen!2sau!4v1756546062742!5m2!1sen!2sau"
+          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hours + FAQs -->
+  <section id="hours" class="wrap">
+    <div class="cols cols--2">
+      <div>
+        <h2 class="sec-title">Opening Hours</h2>
+        <ul class="hours">
+          <li><span>Mon–Thu</span><b>8:30 am – 8:00 pm</b></li>
+          <li><span>Fri</span><b>8:30 am – 5:00 pm</b></li>
+          <li><span>Sat</span><b>8:30 am – 1:00 pm</b></li>
+          <li><span>Sun</span><b>Closed</b></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="sec-title">FAQs</h2>
+        <details class="faq">
+          <summary>Do you offer sedation?</summary>
+          <p>Yes — gentle IV sedation is available for suitable patients. We’ll discuss this at your consult.</p>
+        </details>
+        <details class="faq">
+          <summary>Is All-on-4® right for me?</summary>
+          <p>We’ll review bone volume, bite and health factors to decide on the safest, most predictable option.</p>
+        </details>
+        <details class="faq">
+          <summary>Do you do single-tooth implants?</summary>
+          <p>Yes, from a single missing tooth to multiple or full-arch solutions.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Citations / Social -->
+  <section class="wrap">
+    <h2 class="sec-title">Profiles & Citations</h2>
+    <ul class="links">
+      <li><a href="https://www.hotfrog.com.au/company/f4b0b646f402d02acb5deb848355b57a/dental-implants-tasmania/launceston/dental-care" target="_blank" rel="noopener">Hotfrog</a></li>
+      <li><a href="https://www.businesslistings.net.au/Dental_Implants/TAS/Launceston/Dental_Implants_Tasmania/884435.aspx" target="_blank" rel="noopener">Business Listings</a></li>
+      <li><a href="https://www.localbusinessguide.com.au/business/dental-implants-tasmania/" target="_blank" rel="noopener">Local Business Guide</a></li>
+      <li><a href="https://www.tupalo.net/en/launceston-tasmania/dental-implants-tasmania" target="_blank" rel="noopener">Tupalo</a></li>
+      <li><a href="https://www.yplocal.com/launceston/health-medicine/dental-implants-tasmania" target="_blank" rel="noopener">YP Local</a></li>
+      <li><a href="https://www.zeemaps.com/map/ntjqs?group=6756404&location=Launceston%20City%2C%20Tasmania%2C%20AUS" target="_blank" rel="noopener">ZeeMaps</a></li>
+      <li><a href="https://dentist.directory/listing/dental-implants-tasmania/" target="_blank" rel="noopener">Dentist.Directory</a></li>
+      <li><a href="https://denpedia.com/directory/dental-implants-tasmania/" target="_blank" rel="noopener">Denpedia</a></li>
+      <li><a href="https://www.provenexpert.com/en-us/dental-implants-tasmania2/" target="_blank" rel="noopener">ProvenExpert</a></li>
+    </ul>
+
+    <div class="social">
+      <a href="https://www.facebook.com/dentalimplantstasmania/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://x.com/dentaltasmania" target="_blank" rel="noopener">X (Twitter)</a>
+      <a href="https://www.linkedin.com/company/dental-implants-tasmania/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.youtube.com/@dentalimplantstasmania/" target="_blank" rel="noopener">YouTube</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="foot">
+    <div class="wrap foot__grid">
+      <div>
+        <div class="foot__name">Dental Implants Tasmania</div>
+        <div class="foot__meta">93 Bathurst St, Launceston TAS 7250</div>
+      </div>
+      <div class="foot__actions">
+        <a class="pill pill--light" href="tel:+61363881558">Call (03) 6388 1558</a>
+        <a class="pill pill--light" href="mailto:launceston@innovadental.com.au">Email</a>
+      </div>
+    </div>
+    <p class="foot__copy">© Dental Implants Tasmania. All rights reserved.</p>
+  </footer>
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Dental Implants Tasmania",
+    "url": "https://dentalimplantstasmania.com.au/",
+    "telephone": "+61-3-6388-1558",
+    "email": "launceston@innovadental.com.au",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "93 Bathurst St",
+      "addressLocality": "Launceston",
+      "addressRegion": "TAS",
+      "postalCode": "7250",
+      "addressCountry": "AU"
+    },
+    "geo": {"@type":"GeoCoordinates","latitude":-41.4434714,"longitude":147.137374},
+    "openingHoursSpecification": [
+      {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday"],"opens":"08:30","closes":"20:00"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":["Friday"],"opens":"08:30","closes":"17:00"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday"],"opens":"08:30","closes":"13:00"}
+    ],
+    "sameAs": [
+      "https://www.facebook.com/dentalimplantstasmania/",
+      "https://x.com/dentaltasmania",
+      "https://www.linkedin.com/company/dental-implants-tasmania/",
+      "https://www.youtube.com/@dentalimplantstasmania/"
+    ]
+  }
+  </script>
+</body>
+</html>
